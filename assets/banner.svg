@@ -1,0 +1,86 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Background Animated Orbs (behind text) -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="140;180;140" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="160" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="170;130;170" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Financial Bars (bottom-right background) -->
+  <g opacity="0.22">
+    <rect x="940" y="210" width="16" height="70" rx="4" fill="#38BDF8">
+      <animate attributeName="height" values="70;110;70" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="210;170;210" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="970" y="180" width="16" height="100" rx="4" fill="#F59E0B">
+      <animate attributeName="height" values="100;65;100" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="180;215;180" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1000" y="150" width="16" height="130" rx="4" fill="#10B981">
+      <animate attributeName="height" values="130;90;130" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="150;190;150" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1030" y="190" width="16" height="90" rx="4" fill="#38BDF8">
+      <animate attributeName="height" values="90;135;90" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="190;145;190" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1060" y="160" width="16" height="120" rx="4" fill="#F59E0B">
+      <animate attributeName="height" values="120;80;120" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="160;200;160" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Top & Bottom Accent Borders -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+  <rect x="0" y="316" width="1200" height="4" fill="url(#accentLine)"/>
+
+  <!-- Foreground Title & Subtitle (Guaranteed above all animated elements) -->
+  <g>
+    <rect x="80" y="56" width="290" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="225" y="76" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#F59E0B" letter-spacing="1.2">
+      CURATED ECOSYSTEM · 2026
+    </text>
+
+    <text x="80" y="142" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="40" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+      Awesome Construction Cloud
+    </text>
+    <text x="80" y="192" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="40" font-weight="800" fill="#38BDF8" letter-spacing="-0.5">
+      Financial Management
+    </text>
+
+    <text x="80" y="238" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="400" fill="#CBD5E1">
+      Job Cost Accounting · WIP Reporting · AIA Progress Billing · Subcontractor Pay Apps · FP&amp;A
+    </text>
+  </g>
+</svg>
