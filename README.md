@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage Intacct Construction](https://sage.com)**  
-
-  Cloud-native construction financial management platform featuring dimensional job costing, automated WIP reporting, AIA progress billing, and multi-entity consolidation.
-
-
-
-- **[Procore Construction Financials](https://procore.com)**  
-
-  Collaborative construction financial suite connecting real-time field budgets, commitments, change orders, subcontractor invoicing, and ERP accounting syncs.
-
-
-
-- **[Acumatica Construction Edition](https://acumatica.com)**  
-
-  True cloud ERP engineered for contractors with integrated job cost accounting, project management, payroll, retainage tracking, and mobile field expense capture.
-
-
-
-- **[Trimble Viewpoint Vista](https://viewpoint.com)**  
-
-  Enterprise construction accounting and operations ERP delivering comprehensive job costing, equipment costing, payroll, and project controls for commercial and heavy civil contractors.
-
-
-
-- **[CMiC Financials](https://cmicglobal.com)**  
-
-  Single-database enterprise construction ERP unifying core accounting, job cost ledgers, subcontractor management, and capital project controls.
-
-
-
-- **[Foundation Software](https://foundationsoft.com)**  
-
-  Cloud-hosted construction accounting platform purpose-built for job costing, certified/union payroll, AIA billing, and over/under billing WIP schedules.
-
-
-
-- **[Jonas Construction Software](https://jonasconstruction.com)**  
-
-  Integrated construction and service management accounting ERP covering job costing, inventory, equipment tracking, and service billing for specialty trades.
-
-
-
-- **[Briq](https://briq.com)**  
-
-  AI-powered construction financial automation and FP&A platform automating AP invoice capture, job-cost coding, WIP forecasting, and cash-flow modeling.
-
-
-
-- **[Buildertrend Financials](https://buildertrend.com)**  
-
-  Cloud financial and project management platform for residential builders and remodelers featuring job-cost budgets, client invoicing, POs, and QuickBooks/Xero sync.
-
-
-
-- **[RedTeam Flex](https://redteam.com)**  
-
-  Commercial construction financial and project management platform unifying preconstruction estimates, commitments, change management, and AIA-style progress billing.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Trimble Viewpoint Vista](https://viewpoint.com)** | Enterprise construction accounting and operations ERP delivering comprehensive job costing, equipment costing, payroll, and project controls for commercial and heavy civil contractors. | Starts at ~$150+/user/month (quote-based; plus implementation fees equal to or exceeding first-year license) | No free tier or self-service trial; guided live demo available upon sales request | ~$3.59B annual revenue (Trimble Inc. FY25) / ~$18.64B market cap |
+| **[Sage Intacct Construction](https://sage.com)** | Cloud-native construction financial management platform featuring dimensional job costing, automated WIP reporting, AIA progress billing, and multi-entity consolidation. | Starts at ~$9,000–$11,000/year (base core financials, single user); construction bundles average $20,000–$35,000+/year | No self-service free trial; partner-guided 30-day trial environments / demo sandboxes available | ~$3.28B (£2.51B) annual revenue (The Sage Group plc FY25) |
+| **[Procore Construction Financials](https://procore.com)** | Collaborative construction financial suite connecting real-time field budgets, commitments, change orders, subcontractor invoicing, and ERP accounting syncs. | Starts at ~$4,500–$10,000+/year (based on Annual Construction Volume, unlimited users) | Free forever for invited subcontractors/collaborators & free Construction Network / Bid Board access; no self-serve full-platform trial | ~$1.32B annual revenue (FY25) / ~$11.31B market cap |
+| **[Acumatica Construction Edition](https://acumatica.com)** | True cloud ERP engineered for contractors with integrated job cost accounting, project management, payroll, retainage tracking, and mobile field expense capture. | Starts at ~$6,400/year (general) or <$1,500/month (~$18,000/year) for targeted construction bundles | No self-service free trial; personalized live demos and guided test environments via VARs | $2B valuation (acquired by Vista Equity Partners, May 2025) |
+| **[Foundation Software](https://foundationsoft.com)** | Cloud-hosted construction accounting platform purpose-built for job costing, certified/union payroll, AIA billing, and over/under billing WIP schedules. | Starts at ~$500/month (modular pricing based on user count and add-ons) | No self-service free trial; personalized live software demo available upon request | >$200M annual revenue / >$2B target valuation |
+| **[Buildertrend Financials](https://buildertrend.com)** | Cloud financial and project management platform for residential builders and remodelers featuring job-cost budgets, client invoicing, POs, and QuickBooks/Xero sync. | Starts at ~$299–$499/month (Essential tier, flat-rate with unlimited users and projects) | No free tier or self-service free trial; guided software demos hosted by sales team | ~$100M–$500M est. annual revenue (>$100M ARR) |
+| **[Briq](https://briq.com)** | AI-powered construction financial automation and FP&A platform automating AP invoice capture, job-cost coding, WIP forecasting, and cash-flow modeling. | Starts at ~$1,750+/month (quote-based by workflow/data volume) | No free tier or self-service free trial; personalized product demo and consultation | $150M valuation (Series B extension, Jan 2024) |
+| **[CMiC Financials](https://cmicglobal.com)** | Single-database enterprise construction ERP unifying core accounting, job cost ledgers, subcontractor management, and capital project controls. | Starts at ~$100/user/month (~$50,000–$150,000+/year annual software spend) | No free tier or self-service free trial; tailored software demo upon request | ~$75M–$140M est. annual revenue |
+| **[Jonas Construction Software](https://jonasconstruction.com)** | Integrated construction and service management accounting ERP covering job costing, inventory, equipment tracking, and service billing for specialty trades. | Starts at ~$150–$249+/user/month (modular quote-based pricing) | No free tier or self-service free trial; customized live product demos upon request | ~$10M–$100M+ est. division revenue (Constellation Software parent: ~$11B–$13B) |
+| **[RedTeam Flex](https://redteam.com)** | Commercial construction financial and project management platform unifying preconstruction estimates, commitments, change management, and AIA-style progress billing. | Starts at ~$500/month (~$10,000/year base, unlimited users/projects) | 30-day free trial on RedTeam Go (no credit card); guided demo only for RedTeam Flex | ~$18.5M–$19.1M est. ARR |
 
 
 
